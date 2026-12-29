@@ -11,7 +11,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Student%20Productivity-008C95?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Category-Education-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI-Powered-7C3AED?style=for-the-badge" />
 </p>
 
 ---
